@@ -35,6 +35,7 @@ and the progressive development of programming skills.
 | Even Digit Counter | ![Easy](https://img.shields.io/badge/Easy-3fb950?style=flat) | [View](./02-Loops/CountEvenDigits/README.md) | [Template](./02-Loops/CountEvenDigits/CountEvenDigits.java) | [Solution](./02-Loops/CountEvenDigits/CountEvenDigitsSolution.java) |
 | Reverse a Number | ![Easy](https://img.shields.io/badge/Easy-3fb950?style=flat) | [View](./02-Loops/ReverseNumber/README.md) | [Template](./02-Loops/ReverseNumber/ReverseNumber.java) | [Solution](./02-Loops/ReverseNumber/ReverseNumberSolution.java) |
 | Palindrome Number | ![Easy](https://img.shields.io/badge/Easy-3fb950?style=flat) | [View](./02-Loops/PalindromeNumber/README.md) | [Template](./02-Loops/PalindromeNumber/PalindromeNumber.java) | [Solution](./02-Loops/PalindromeNumber/PalindromeNumberSolution.java) |
+| Prime Number | ![Easy](https://img.shields.io/badge/Easy-3fb950?style=flat) | [View](./02-Loops/PrimeNumber/README.md) | [Template](./02-Loops/PrimeNumber/PrimeNumber.java) | [Solution](./02-Loops/PrimeNumber/PrimeNumberSolution.java) |
 
 ### 03: Methods
 
