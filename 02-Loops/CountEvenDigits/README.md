@@ -38,6 +38,12 @@ Print the number of even digits in the input integer.
 
 The even digits are `2`, `4`, `0` and `0`.
 
+## Method Signature
+
+```java
+public static int even(int number)
+```
+
 ## Constraints
 
 - The input can be positive or negative.

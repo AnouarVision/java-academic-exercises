@@ -1,6 +1,11 @@
 
 # Java exercises
 
+[![Status](https://img.shields.io/badge/status-in%20progress-yellow?style=flat-square)](https://github.com/AnouarVision/java-academic-exercises)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Educational](https://img.shields.io/badge/category-educational-blueviolet?style=flat-square&logo=googlescholar&logoColor=white)](https://github.com/AnouarVision/java-academic-exercises)
+[![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen?style=flat-square)](https://github.com/AnouarVision/java-academic-exercises)
+
 A collection of Java programming exercises developed during my
 Computer Science studies at the University of Florence (UniFi).
 
@@ -28,6 +33,8 @@ and the progressive development of programming skills.
 | Exercise | Difficulty | Problem | Template | Solution |
 |:--------:|:----------:|:-------:|:--------:|:--------:|
 | Even Digit Counter | ![Easy](https://img.shields.io/badge/Easy-3fb950?style=flat) | [View](./02-Loops/CountEvenDigits/README.md) | [Template](./02-Loops/CountEvenDigits/CountEvenDigits.java) | [Solution](./02-Loops/CountEvenDigits/CountEvenDigitsSolution.java) |
+| Reverse a Number | ![Easy](https://img.shields.io/badge/Easy-3fb950?style=flat) | [View](./02-Loops/ReverseNumber/README.md) | [Template](./02-Loops/ReverseNumber/ReverseNumber.java) | [Solution](./02-Loops/ReverseNumber/ReverseNumberSolution.java) |
+| Palindrome Number | ![Easy](https://img.shields.io/badge/Easy-3fb950?style=flat) | [View](./02-Loops/PalindromeNumber/README.md) | [Template](./02-Loops/PalindromeNumber/PalindromeNumber.java) | [Solution](./02-Loops/PalindromeNumber/PalindromeNumberSolution.java) |
 
 ### 03: Methods
 
